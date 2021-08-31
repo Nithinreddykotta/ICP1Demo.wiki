@@ -28,8 +28,6 @@
 
 ![](https://github.com/Nithinreddykotta/ICP1Demo/blob/main/Documentation/5.PNG)
 
-6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
-
 7.Create a branch for your repo and make a pull request
 
 ![](https://github.com/Nithinreddykotta/ICP1Demo/blob/main/Documentation/7.PNG)
